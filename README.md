@@ -1,4 +1,6 @@
-# Scryptsss
+# 🎬 Scryptsss
+
+![Free AI Model](https://img.shields.io/badge/Free-AI%20Model-blue) [![Agensi.io](https://img.shields.io/badge/Agensi.io-Free%20AI%20Skills-purple)](https://www.agensi.io)
 
 **Scryptsss** is a small language model that writes movie scripts in
 professional Hollywood screenplay format. She is a professional female
@@ -105,3 +107,14 @@ Then convert the trained model to GGUF with llama.cpp's
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## 🔑 Keywords
+
+scryptsss, ai screenwriter, screenplay ai, movie script generator, hollywood screenplay, gguf, llama.cpp, small language model, offline ai, screenwriting, story bible, ai agent skill
+
+## 🔗 More by MegaArtAiKing
+
+Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.

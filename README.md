@@ -118,3 +118,25 @@ scryptsss, ai screenwriter, screenplay ai, movie script generator, hollywood scr
 Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
 
 ⭐ Star this repo if it helps you.
+
+
+## Scene-Starter Prompts to Try
+
+Scryptsss writes in screenplay format, so seed it with a slugline plus one line of action and let it continue. A few starters across genres:
+
+```text
+INT. ABANDONED LIGHTHOUSE - NIGHT
+MARA (40s) climbs the stairs, flashlight shaking, as the lamp turns on by itself.
+```
+
+```text
+EXT. SMALL-TOWN MAIN STREET - DAY
+Two rival food-truck owners, JUNE and CARLOS, park in the same spot at the same moment.
+```
+
+```text
+INT. SPACESHIP COCKPIT - NIGHT
+The navigation screen blinks: a signal is coming from inside the ship.
+```
+
+Tips: name your characters in CAPS the first time they appear, keep the opening action to one or two lines, and regenerate the same starter a few times — small model, different takes each run.

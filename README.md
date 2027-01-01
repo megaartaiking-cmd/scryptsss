@@ -140,3 +140,14 @@ The navigation screen blinks: a signal is coming from inside the ship.
 ```
 
 Tips: name your characters in CAPS the first time they appear, keep the opening action to one or two lines, and regenerate the same starter a few times — small model, different takes each run.
+
+
+## Tuning the Output: What Each Setting Does
+
+The recommended settings above are a starting point. Change one at a time so you can see its effect:
+
+- **Temperature 0.3–0.5** controls randomness. Near 0.3, sluglines and format stay clean but dialogue can feel safe; near 0.5, lines get livelier but formatting slips more often. Above ~0.7 a 30M model usually falls apart.
+- **Top-p 0.9** limits word choices to the most plausible ones, which keeps names and places consistent within a scene.
+- **Repeat penalty 1.1** discourages loops. If the same action line keeps coming back, nudge it to 1.15; much higher and character names start getting avoided too.
+- **Output length (`-n 200`)**: short generations work best. The context window is only 512 tokens, so generate one scene at a time and start the next scene with a fresh slugline.
+- **If output drifts:** stop, paste the last good slugline as a new prompt, and continue from there instead of letting a long generation wander.
